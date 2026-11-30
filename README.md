@@ -14,7 +14,8 @@ Other: Laravel, Git and GitHub, Docker
 
 Featured Work
 OrangeSteps ERP. A construction management platform used in live business operations. This is a private repository, and details are available on request.
-MERN Business Dashboard. A sample dashboard with authentication, CRUD modules, and reports. Repository: github.com/KvigneshWorks/mern-business-dashboard
+MERN Business Dashboard. A sample dashboard with authentication, CRUD modules, and reports. 
+Repository: github.com/KvigneshWorks/mern-business-dashboard
 
 Connect
 LinkedIn: linkedin.com/in/kvigneshworks
