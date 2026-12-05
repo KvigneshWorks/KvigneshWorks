@@ -1,7 +1,7 @@
 Vignesh K
 MERN Full Stack Developer
 
-I build practical web and ERP software for real businesses. Over the past 1.7 years, I have delivered live systems for civil construction companies, with a focus on usability, reliability, and clean code.
+I build practical web and ERP software for real businesses. Over the past 2 years, I have delivered live systems for civil construction companies, with a focus on usability, reliability, and clean code.
 
 Focus
 Full-stack web applications, ERP modules, dashboards, and AI-assisted tools.
